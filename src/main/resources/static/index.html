@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spring Boot Calculator API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Spring Calculator</h1>
+
+    <input
+            type="number"
+            id="a"
+            placeholder="Enter first number">
+
+    <input
+            type="number"
+            id="b"
+            placeholder="Enter second number">
+
+    <br>
+
+    <button onclick="calculate('add')">
+        Add
+    </button>
+
+    <button onclick="calculate('subtract')">
+        Subtract
+    </button>
+
+    <button onclick="calculate('multiply')">
+        Multiply
+    </button>
+
+    <button onclick="calculate('divide')">
+        Divide
+    </button>
+
+    <h2 id="result">
+        Result:
+    </h2>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
